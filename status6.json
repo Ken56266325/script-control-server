@@ -40797,6 +40797,16 @@
             "countdown_start_time": "2026-11-26T20:17:27.304540",
             "affiliation_balance": 0,
             "plan": "Basique"
+        },
+        {
+            "id": "anthariantsoaw48uLqUX",
+            "android_id": "ffa5f15a4d7f382f2d29e6bfb0775a38",
+            "referred_by": null,
+            "referred_to": [],
+            "status": "active",
+            "countdown_start_time": "2026-12-05T19:53:29.331645",
+            "affiliation_balance": 0,
+            "countdown_paused": false
         }
     ],
     "references": {
