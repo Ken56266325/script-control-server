@@ -40807,9 +40807,11 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-11-30T20:38:40.733399",
+            "countdown_start_time": "2026-11-29T18:20:27.849793",
             "affiliation_balance": 0,
-            "countdown_paused": false
+            "countdown_paused": true,
+            "paused_remaining_time": 94692,
+            "pause_count": 1
         }
     ],
     "references": {
