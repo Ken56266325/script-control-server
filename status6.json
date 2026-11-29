@@ -40806,11 +40806,10 @@
             "android_id": "ffa5f15a4d7f382f2d29e6bfb0775a38",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-11-29T18:20:27.849793",
+            "status": "active",
+            "countdown_start_time": "2026-11-30T22:20:50.779807",
             "affiliation_balance": 0,
-            "countdown_paused": true,
-            "paused_remaining_time": 94692,
+            "countdown_paused": false,
             "pause_count": 1
         }
     ],
