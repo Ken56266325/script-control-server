@@ -24219,11 +24219,12 @@
             "referred_by": "SylvieiShdhZQ5",
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-03T23:06:46.488600",
+            "countdown_start_time": "2026-11-29T07:11:07.108679",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": false,
-            "pause_count": 4
+            "countdown_paused": true,
+            "pause_count": 4,
+            "paused_remaining_time": 402939
         },
         {
             "id": "Rosette42626",
