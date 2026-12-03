@@ -40528,11 +40528,12 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-08T06:42:45.708307",
+            "countdown_start_time": "2026-12-03T21:48:24.050257",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": false,
-            "pause_count": 3
+            "countdown_paused": true,
+            "pause_count": 3,
+            "paused_remaining_time": 377661
         },
         {
             "id": "Rovak8BRDJ9T",
