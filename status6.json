@@ -29767,7 +29767,9 @@
             "id": "EggoThunderyLH4CR73",
             "android_id": "93abab710270b832528bebc00c4e604e",
             "referred_by": null,
-            "referred_to": [],
+            "referred_to": [
+                "huggo14LUpKaoTO"
+            ],
             "status": "inactive",
             "countdown_start_time": "2026-11-15T22:59:24.648349",
             "affiliation_balance": 0,
@@ -40825,6 +40827,16 @@
             "referred_to": [],
             "status": "inactive",
             "countdown_start_time": "2026-12-01T21:09:42.253387",
+            "affiliation_balance": 0,
+            "plan": "Basique"
+        },
+        {
+            "id": "huggo14LUpKaoTO",
+            "android_id": "b50e837c01a6e37c88180602e61efd0e",
+            "referred_by": "EggoThunderyLH4CR73",
+            "referred_to": [],
+            "status": "active",
+            "countdown_start_time": "2026-12-04T23:34:28.477372",
             "affiliation_balance": 0,
             "plan": "Basique"
         }
