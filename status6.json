@@ -40529,13 +40529,12 @@
             "android_id": "070f46d1a608cbe81291733fc4fb77b7",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-12-03T21:48:24.050257",
+            "status": "active",
+            "countdown_start_time": "2026-12-10T03:42:50.132421",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 3,
-            "paused_remaining_time": 377661
+            "countdown_paused": false,
+            "pause_count": 3
         },
         {
             "id": "Rovak8BRDJ9T",
