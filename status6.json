@@ -40397,12 +40397,11 @@
             "android_id": "18acbc73cda708f420e33ef44b837d78",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-11-25T18:29:16.672909",
+            "status": "active",
+            "countdown_start_time": "2026-12-10T03:03:32.659526",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "paused_remaining_time": 314902
+            "countdown_paused": false
         },
         {
             "id": "nambinintsoaK25232Rs",
