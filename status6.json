@@ -38780,13 +38780,12 @@
             "referred_by": null,
             "referred_to": [],
             "status": "inactive",
-            "countdown_start_time": "2026-11-28T07:29:34.336359",
+            "countdown_start_time": "2026-12-06T11:45:28.894976",
             "affiliation_balance": 0,
             "plan": "Semaine",
             "pause_count": 1,
             "max_pauses": 3,
-            "countdown_paused": true,
-            "paused_remaining_time": 90709
+            "countdown_paused": false
         },
         {
             "id": "Andry2Dg2Wi3FL",
