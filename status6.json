@@ -36679,12 +36679,13 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-10T01:06:26.978947",
+            "countdown_start_time": "2026-12-07T19:09:27.605826",
             "affiliation_balance": 0,
             "plan": "Basique",
             "pause_count": 0,
-            "countdown_paused": false,
-            "max_pauses": 3
+            "countdown_paused": true,
+            "max_pauses": 3,
+            "paused_remaining_time": 194219
         },
         {
             "id": "AntoineHS43QMNV",
