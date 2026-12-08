@@ -40396,11 +40396,10 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-08T07:26:02.505663",
+            "countdown_start_time": "2026-12-11T13:01:14.209319",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "paused_remaining_time": 250662
+            "countdown_paused": false
         },
         {
             "id": "nambinintsoaK25232Rs",
