@@ -29771,12 +29771,11 @@
                 "huggo14LUpKaoTO"
             ],
             "status": "inactive",
-            "countdown_start_time": "2026-11-15T22:59:24.648349",
+            "countdown_start_time": "2026-12-08T13:47:36.722840",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 4,
-            "paused_remaining_time": 192590
+            "countdown_paused": false,
+            "pause_count": 4
         },
         {
             "id": "ElychaRioLGwCbgKr",
