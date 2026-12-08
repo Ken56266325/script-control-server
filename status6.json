@@ -40830,9 +40830,12 @@
             "referred_by": "EggoThunderyLH4CR73",
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-10T19:18:49.240728",
+            "countdown_start_time": "2026-12-08T16:17:09.747333",
             "affiliation_balance": 0,
-            "plan": "Basique"
+            "plan": "Basique",
+            "paused_remaining_time": 183699,
+            "countdown_paused": true,
+            "pause_count": 1
         }
     ],
     "references": {
