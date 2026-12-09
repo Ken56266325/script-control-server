@@ -39251,14 +39251,13 @@
             "android_id": "6b6759ba4f8d5e2e8a8ed3dc144d9fd0",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-11-25T10:10:08.783028",
+            "status": "active",
+            "countdown_start_time": "2026-12-14T18:26:09.532637",
             "affiliation_balance": 0,
-            "countdown_paused": true,
+            "countdown_paused": false,
             "pause_count": 0,
             "max_pauses": 3,
-            "plan": "Basique",
-            "paused_remaining_time": 468295
+            "plan": "Basique"
         },
         {
             "id": "AndreaKnfOkGa",
