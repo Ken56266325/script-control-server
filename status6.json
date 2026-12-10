@@ -40835,6 +40835,16 @@
             "plan": "Basique",
             "countdown_paused": false,
             "pause_count": 2
+        },
+        {
+            "id": "theophile00791A7RzfT",
+            "android_id": "@theophile007",
+            "referred_by": null,
+            "referred_to": [],
+            "status": "active",
+            "countdown_start_time": "2026-12-11T04:02:24.569405",
+            "affiliation_balance": 0,
+            "plan": "Basique"
         }
     ],
     "references": {
