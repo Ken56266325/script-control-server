@@ -18943,12 +18943,11 @@
                 "Fasap7DAApwl"
             ],
             "status": "active",
-            "countdown_start_time": "2026-12-07T20:07:53.180058",
+            "countdown_start_time": "2026-12-11T15:30:19.294892",
             "affiliation_balance": 3000,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 3,
-            "paused_remaining_time": 2114
+            "countdown_paused": false,
+            "pause_count": 3
         },
         {
             "id": "YtokianaQHxOXDY3",
