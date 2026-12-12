@@ -22866,13 +22866,12 @@
                 "MichelleMichelleQ2AiOAU8",
                 "sabrinaRafanomezampitiavanalWizZCUr"
             ],
-            "status": "inactive",
-            "countdown_start_time": "2026-11-20T19:06:28.035269",
+            "status": "active",
+            "countdown_start_time": "2026-12-19T08:33:50.573132",
             "affiliation_balance": 3000,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 3,
-            "paused_remaining_time": 597627
+            "countdown_paused": false,
+            "pause_count": 3
         },
         {
             "id": "geldoa0LOLdF",
