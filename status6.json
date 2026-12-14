@@ -40828,11 +40828,12 @@
             "referred_by": "EggoThunderyLH4CR73",
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-18T04:06:17.472458",
+            "countdown_start_time": "2026-12-14T09:01:05.690721",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": false,
-            "pause_count": 3
+            "countdown_paused": true,
+            "pause_count": 3,
+            "paused_remaining_time": 327911
         },
         {
             "id": "theophile00791A7RzfT",
