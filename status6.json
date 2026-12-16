@@ -26601,13 +26601,12 @@
             "referred_by": "Claudin6189393",
             "referred_to": [],
             "status": "inactive",
-            "countdown_start_time": "2026-11-23T05:37:15.928160",
+            "countdown_start_time": "2026-12-16T12:42:17.727500",
             "affiliation_balance": 0,
             "plan": "Semaine",
-            "countdown_paused": true,
+            "countdown_paused": false,
             "pause_count": 3,
-            "max_pauses": 3,
-            "paused_remaining_time": 531296
+            "max_pauses": 3
         },
         {
             "id": "farakdWf0dlp",
