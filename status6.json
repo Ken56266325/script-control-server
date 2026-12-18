@@ -40391,12 +40391,13 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-25T15:02:45.644474",
+            "countdown_start_time": "2026-12-18T12:34:25.455652",
             "affiliation_balance": 0,
             "plan": "Semaine",
-            "countdown_paused": false,
-            "pause_count": 1,
-            "max_pauses": 3
+            "countdown_paused": true,
+            "pause_count": 2,
+            "max_pauses": 3,
+            "paused_remaining_time": 613700
         },
         {
             "id": "nambinintsoaK25232Rs",
