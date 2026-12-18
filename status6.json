@@ -33353,11 +33353,12 @@
             "referred_by": "NadiaxEHQNbby",
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-22T09:07:46.079027",
+            "countdown_start_time": "2026-12-18T09:55:37.325666",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": false,
-            "pause_count": 3
+            "countdown_paused": true,
+            "pause_count": 3,
+            "paused_remaining_time": 342728
         },
         {
             "id": "GrandgrVBxGOd",
