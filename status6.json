@@ -40752,11 +40752,10 @@
             "referred_by": "RomualdVkgjeCpi",
             "referred_to": [],
             "status": "inactive",
-            "countdown_start_time": "2026-11-28T16:57:07.761349",
+            "countdown_start_time": "2026-12-20T20:16:31.092656",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "paused_remaining_time": 578136,
+            "countdown_paused": false,
             "pause_count": 1
         },
         {
