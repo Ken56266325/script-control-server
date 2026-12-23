@@ -37110,12 +37110,11 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-22T11:26:57.217299",
+            "countdown_start_time": "2026-12-24T05:46:06.509879",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 4,
-            "paused_remaining_time": 65444
+            "countdown_paused": false,
+            "pause_count": 4
         },
         {
             "id": "EllahqapDfQ7W",
