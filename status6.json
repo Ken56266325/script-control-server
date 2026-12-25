@@ -36675,10 +36675,10 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2026-12-26T07:29:39.180682",
+            "countdown_start_time": "2027-01-02T07:29:39.180682",
             "affiliation_balance": 0,
             "plan": "Semaine",
-            "pause_count": 2,
+            "pause_count": 0,
             "countdown_paused": false,
             "max_pauses": 3
         },
