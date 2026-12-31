@@ -38431,14 +38431,13 @@
             "android_id": "271434f1920e94fb1db52876dc1472b4",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-08-04T07:31:29.842082",
+            "status": "active",
+            "countdown_start_time": "2026-12-31T08:04:10.035082",
             "affiliation_balance": 0,
             "plan": "Basique",
             "pause_count": 0,
             "max_pauses": 3,
-            "countdown_paused": true,
-            "paused_remaining_time": 0
+            "countdown_paused": false
         },
         {
             "id": "DieuEOyBpWre",
