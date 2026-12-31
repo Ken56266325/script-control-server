@@ -37758,11 +37758,12 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2027-01-02T07:32:16.934968",
+            "countdown_start_time": "2026-12-31T04:20:42.880040",
             "affiliation_balance": 0,
-            "countdown_paused": false,
+            "countdown_paused": true,
             "plan": "Basique",
-            "pause_count": 4
+            "pause_count": 4,
+            "paused_remaining_time": 184294
         },
         {
             "id": "RaissassTrGqOh",
