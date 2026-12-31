@@ -33688,11 +33688,12 @@
             "referred_by": null,
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2027-01-02T05:26:39.652964",
+            "countdown_start_time": "2026-12-31T04:20:36.021071",
             "affiliation_balance": 0,
-            "countdown_paused": false,
+            "countdown_paused": true,
             "plan": "Basique",
-            "pause_count": 3
+            "pause_count": 3,
+            "paused_remaining_time": 176763
         },
         {
             "id": "IlovonjyJXObxkUt",
