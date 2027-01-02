@@ -30059,12 +30059,13 @@
             "referred_by": "Claudin6189393",
             "referred_to": [],
             "status": "active",
-            "countdown_start_time": "2027-01-09T07:09:44.441930",
+            "countdown_start_time": "2027-01-02T11:58:10.907699",
             "affiliation_balance": 0,
             "plan": "Semaine",
-            "countdown_paused": false,
-            "pause_count": 0,
-            "max_pauses": 3
+            "countdown_paused": true,
+            "pause_count": 1,
+            "max_pauses": 3,
+            "paused_remaining_time": 587493
         },
         {
             "id": "MAYTUPJl2ZIr2U",
