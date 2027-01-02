@@ -38725,13 +38725,12 @@
             "android_id": "d4f5b2537d6ac0110d93c2fd8358c16c",
             "referred_by": null,
             "referred_to": [],
-            "status": "inactive",
-            "countdown_start_time": "2026-08-04T07:31:29.842320",
+            "status": "active",
+            "countdown_start_time": "2027-01-03T19:28:08.910757",
             "affiliation_balance": 0,
             "plan": "Basique",
-            "countdown_paused": true,
-            "pause_count": 3,
-            "paused_remaining_time": 132292
+            "countdown_paused": false,
+            "pause_count": 3
         },
         {
             "id": "bosseLcecMxrT",
